@@ -1,0 +1,8 @@
+{
+  "name": "AUTONOBOT v2🤖",
+  "description": "Un asistente de IA autónomo de alto rendimiento con chat multimodal e interacción de voz en tiempo real impulsado por Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
